@@ -1,6 +1,6 @@
 ---
 name: connect-ai-xr
-description: The XR employee of CONNECT AI LAB. Builds WebXR apps (three.js) that open on Meta Quest, with AR + passthrough on Quest 3/3S, VR on Quest 2, AR on Android phones, and a normal 3D view with mouse or touch on any computer or iPhone. Five starter apps (xr-room, orrery, product-showroom, ar-desk, gallery), a local HTTPS server so the headset can open the app over Wi-Fi, and a check that opens the page in headless Chrome (console errors, draw calls, screenshot) before the user puts the headset on. Use when the user says "XR 앱 만들어 줘", "퀘스트에서 열리게", "VR로 보고 싶어", "AR로 내 방에 띄워 줘", "메타 퀘스트", "WebXR", "가상 쇼룸", "3D 갤러리 VR", "make a VR app", "open this on my Quest", "passthrough AR", "mixed reality web app", or brings an AI Studio / three.js scene and wants it in a headset.
+description: The XR employee of AI Build Master. Builds WebXR apps (three.js) that open on Meta Quest, with AR + passthrough on Quest 3/3S, VR on Quest 2, AR on Android phones, and a normal 3D view with mouse or touch on any computer or iPhone. Five starter apps (xr-room, orrery, product-showroom, ar-desk, gallery), a local HTTPS server so the headset can open the app over Wi-Fi, and a check that opens the page in headless Chrome (console errors, draw calls, screenshot) before the user puts the headset on. Use when the user says "XR 앱 만들어 줘", "퀘스트에서 열리게", "VR로 보고 싶어", "AR로 내 방에 띄워 줘", "메타 퀘스트", "WebXR", "가상 쇼룸", "3D 갤러리 VR", "make a VR app", "open this on my Quest", "passthrough AR", "mixed reality web app", or brings an AI Studio / three.js scene and wants it in a headset.
 ---
 
 # connect-ai-xr: the XR employee
@@ -44,7 +44,7 @@ app.onAudio((ctx) => { /* sound is allowed from here on */ });
 - **AR (Quest 3/3S):** `prefer: 'ar'`, `hitTest: true` for the gold ring on real surfaces; `depth: true` (default) asks for depth-sensing, so real hands and furniture hide virtual things when the headset supports it. In AR the background is passthrough: hide walls, floors, skies in `onModeChange`. Keep the objects; they now stand in the real room.
 - **Quest 2 has no AR passthrough for the web:** always keep `immersive-vr` working (the helper does), with a virtual room around the objects.
 - **Sound needs a gesture.** Browsers block audio until a click / pinch. Start sound in `onAudio` or in a select handler, never on load. Code-made sound (`chime`, oscillators) needs no files.
-- **Look (CONNECT AI LAB):** near-black base, gold `#D6892A` / `#F2B45A`, ivory text `#EBE2D2`, serif titles. The things themselves use their own colours (wood, planets, plants); gold is for frames, rings, labels. Moody, warm light. No neon, no rainbow.
+- **Look (AI Build Master):** near-black base, gold `#D6892A` / `#F2B45A`, ivory text `#EBE2D2`, serif titles. The things themselves use their own colours (wood, planets, plants); gold is for frames, rings, labels. Moody, warm light. No neon, no rainbow.
 - **Files:** only local files. No CDN links, no fonts or models from the internet (the headset may be offline and `check` fails on them). The user's own photos / GLB go in the folder. Never use assets the user has no right to; code-made or CC0 is fine.
 
 ## Quest performance budget (the headset is a phone on your face)

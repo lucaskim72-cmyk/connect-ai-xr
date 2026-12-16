@@ -55,7 +55,7 @@ for (const s of [-1, 1]) {
 const strip = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.02, H.length - 1.2), new THREE.MeshBasicMaterial({ color: 0x9c7a52, toneMapped: false }));
 strip.position.set(0, H.h - 0.01, (Z0 + Z1) / 2); hall.add(strip);
 // the name on the end wall
-const title = label('CONNECT AI LAB  ·  GALLERY', { size: 0.17, font: 'ui-sans-serif,-apple-system,Arial', weight: 300 });
+const title = label('AI Build Master  ·  GALLERY', { size: 0.17, font: 'ui-sans-serif,-apple-system,Arial', weight: 300 });
 title.position.set(0, 2.5, Z1 + 0.01); hall.add(title);
 const endLine = new THREE.Mesh(new THREE.PlaneGeometry(0.6, 0.008), goldLine); endLine.position.set(0, 2.33, Z1 + 0.01); hall.add(endLine);
 
@@ -151,7 +151,7 @@ const panel = glassPanel(app, {
     const it = items[current] || { title: 'Welcome', note: 'Point at a picture, or walk down the hall.' };
     ctx.fillStyle = '#D6892A'; ctx.fillRect(56, 60, 56, 3);
     ctx.fillStyle = '#EBE2D2'; ctx.font = '400 22px ui-sans-serif, -apple-system, Arial'; ctx.letterSpacing = '6px';
-    ctx.fillText(current >= 0 ? `NO. ${String(current + 1).padStart(2, '0')}  ·  CONNECT AI LAB` : 'CONNECT AI LAB  ·  GALLERY', 56, 108);
+    ctx.fillText(current >= 0 ? `NO. ${String(current + 1).padStart(2, '0')}  ·  AI Build Master` : 'AI Build Master  ·  GALLERY', 56, 108);
     ctx.letterSpacing = '0px';
     ctx.font = '400 84px "Didot","Bodoni 72",Georgia,serif'; ctx.fillText(it.title, 56, 220);
     ctx.fillStyle = 'rgba(235,226,210,0.65)'; ctx.font = '400 28px ui-sans-serif, -apple-system, Arial';

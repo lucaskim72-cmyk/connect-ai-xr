@@ -1,8 +1,8 @@
-<p align="center"><img src="docs/banner.jpg" width="100%" alt="XR, CONNECT AI LAB"></p>
+<p align="center"><img src="docs/banner.jpg" width="100%" alt="XR, AI Build Master"></p>
 
 <p align="center">
-  <b>CONNECT AI LAB</b> · AI education for everyone<br>
-  <a href="https://www.youtube.com/@CONNECT-AI-LAB">YouTube</a> · <a href="https://www.aicitybuilders.com/vibecoding">Course: Visual Vibe Coding</a> · <a href="README.ko.md">한국어</a>
+  <b>AI Build Master</b> · AI education for everyone<br>
+  <a href="https://www.youtube.com/@AIBuildMasterKR">YouTube</a> · <a href="https://www.aicitybuilders.com/vibecoding">Course: Visual Vibe Coding</a> · <a href="README.ko.md">한국어</a>
 </p>
 
 # connect-ai-xr
@@ -61,7 +61,7 @@ Your agent types the commands. You just talk.
 Made a 3D page somewhere else, like Google AI Studio? Bring it in and your agent moves it onto this setup so it opens on the Quest.
 
 <!-- team:start -->
-## CONNECT AI LAB's AI employees
+## AI Build Master's AI employees
 
 I'm building AI employees one by one, in the open. Grab the one you need first.
 
@@ -85,7 +85,7 @@ How to build tools like this with your own AI agent: [Visual Vibe Coding](https:
 
 <table><tr>
 <td width="140" valign="top"><img src="docs/brand/jay.jpg" width="128" alt="AI Mentor Jay"></td>
-<td valign="top"><b>Made by AI Mentor Jay</b> · CONNECT AI LAB<br>
+<td valign="top"><b>Made by AI Mentor Jay</b> · AI Build Master<br>
 I'll keep releasing AI employees as open source, one by one, and show how each one is built on YouTube and in the course.<br>
-<a href="https://www.youtube.com/@CONNECT-AI-LAB">YouTube</a> · <a href="https://www.aicitybuilders.com/vibecoding">Visual Vibe Coding</a> · <a href="https://github.com/wonseokjung">More open source</a></td>
+<a href="https://www.youtube.com/@AIBuildMasterKR">YouTube</a> · <a href="https://www.aicitybuilders.com/vibecoding">Visual Vibe Coding</a> · <a href="https://github.com/wonseokjung">More open source</a></td>
 </tr></table>

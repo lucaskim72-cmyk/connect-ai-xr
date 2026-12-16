@@ -1,4 +1,4 @@
-// connect-xr.js: the small XR helper every connect-ai-xr template uses. CONNECT AI LAB, MIT + Commons Clause (see LICENSE).
+// connect-xr.js: the small XR helper every connect-ai-xr template uses. AI Build Master, MIT + Commons Clause (see LICENSE).
 // One call gives you a three.js scene that opens on Meta Quest (AR with passthrough on Quest 3/3S, VR on Quest 2),
 // on an Android phone (AR), and falls back to a normal 3D view with mouse / touch on any computer or iPhone.
 //
@@ -55,7 +55,7 @@ export async function detectXR() {
  * @param {string|number|null} [o.background]  VR / desktop background colour (AR is always passthrough)
  */
 export async function createXRApp(o = {}) {
-  const opts = { title: 'CONNECT AI XR', subtitle: 'CONNECT AI LAB', prefer: 'vr', hitTest: false, depth: true, cameraPos: [0, 1.6, 3], target: [0, 1.2, 0], environment: true, background: 0x0b0906, ...o };
+  const opts = { title: 'AI BUILD MASTER XR', subtitle: 'AI Build Master', prefer: 'vr', hitTest: false, depth: true, cameraPos: [0, 1.6, 3], target: [0, 1.2, 0], environment: true, background: 0x0b0906, ...o };
   document.head.appendChild(el('style', null, CSS));
 
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
@@ -205,7 +205,7 @@ export async function createXRApp(o = {}) {
   let hitSource = null;
 
   // ---------- buttons ----------
-  const brand = el('div', 'cxr-brand', `CONNECT AI LAB<b>${opts.title}</b><i></i>`);
+  const brand = el('div', 'cxr-brand', `${opts.subtitle || ""}<b>${opts.title}</b><i></i>`);
   const note = el('div', 'cxr-note');
   const bar = el('div', 'cxr-bar');
   document.body.append(brand, note, bar);

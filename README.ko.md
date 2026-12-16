@@ -1,8 +1,8 @@
-<p align="center"><img src="docs/banner.jpg" width="100%" alt="XR, CONNECT AI LAB"></p>
+<p align="center"><img src="docs/banner.jpg" width="100%" alt="XR, AI Build Master"></p>
 
 <p align="center">
-  <b>CONNECT AI LAB</b> · 모두를 위한 AI 교육<br>
-  <a href="https://www.youtube.com/@CONNECT-AI-LAB">YouTube</a> · <a href="https://www.aicitybuilders.com/vibecoding">강의: 비주얼 바이브코딩</a> · <a href="README.md">English</a>
+  <b>AI Build Master</b> · 모두를 위한 AI 교육<br>
+  <a href="https://www.youtube.com/@AIBuildMasterKR">YouTube</a> · <a href="https://www.aicitybuilders.com/vibecoding">강의: 비주얼 바이브코딩</a> · <a href="README.md">English</a>
 </p>
 
 # connect-ai-xr
@@ -61,7 +61,7 @@ Claude Code, Codex, Antigravity, Cursor 채팅창에 이 한 줄 붙여 넣고 �
 구글 AI 스튜디오 같은 데서 만든 3D 웹페이지가 있으신가요? 그것도 가져오시면 퀘스트에서 열리게 다 바꿔 줘요.
 
 <!-- team:start -->
-## CONNECT AI LAB의 AI 직원들
+## AI Build Master의 AI 직원들
 
 AI 직원을 하나씩 오픈소스로 만들고 있어요. 필요한 직원부터 데려가 쓰세요.
 
@@ -85,7 +85,7 @@ AI 직원을 하나씩 오픈소스로 만들고 있어요. 필요한 직원부�
 
 <table><tr>
 <td width="140" valign="top"><img src="docs/brand/jay.jpg" width="128" alt="AI 멘토 제이"></td>
-<td valign="top"><b>만든 사람: AI 멘토 제이</b> · CONNECT AI LAB<br>
+<td valign="top"><b>만든 사람: AI 멘토 제이</b> · AI Build Master<br>
 앞으로도 AI 직원을 하나씩 오픈소스로 풀 거예요. 만드는 법은 유튜브랑 강의에서 다 보여 드려요.<br>
-<a href="https://www.youtube.com/@CONNECT-AI-LAB">유튜브</a> · <a href="https://www.aicitybuilders.com/vibecoding">비주얼 바이브코딩</a> · <a href="https://github.com/wonseokjung">다른 오픈소스</a></td>
+<a href="https://www.youtube.com/@AIBuildMasterKR">유튜브</a> · <a href="https://www.aicitybuilders.com/vibecoding">비주얼 바이브코딩</a> · <a href="https://github.com/wonseokjung">다른 오픈소스</a></td>
 </tr></table>

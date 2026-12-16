@@ -4,7 +4,7 @@
   "description": "Your AI XR employee. A skill and five starter apps so your coding agent (Claude Code, Codex, Antigravity, Cursor) builds WebXR apps that open on Meta Quest: AR with passthrough on Quest 3/3S, VR on Quest 2, and a normal 3D view on any computer or phone. Serves them on your network with HTTPS for the headset and checks them in a headless browser.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
-  "author": "CONNECT AI LAB",
+  "author": "AI Build Master",
   "bin": {
     "connect-ai-xr": "bin/cli.mjs"
   },

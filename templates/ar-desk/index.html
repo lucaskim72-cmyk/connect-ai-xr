@@ -141,7 +141,7 @@ const wall = new THREE.Mesh(new THREE.PlaneGeometry(8, 3.2), wallMat); wall.posi
 const side = new THREE.Mesh(new THREE.PlaneGeometry(4, 3.2), wallMat); side.rotation.y = Math.PI / 2; side.position.set(-1.7, 1.6, 0.65); studio.add(side);
 // thin gold line on the wall, a quiet brand mark
 const line = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 0.006), new THREE.MeshBasicMaterial({ color: 0xd6892a, toneMapped: false })); line.position.set(0.1, 1.5, -1.34); studio.add(line);
-const word = label('CONNECT AI LAB', { size: 0.055, font: 'ui-sans-serif,-apple-system,Arial', weight: 300 }); word.position.set(0.1, 1.58, -1.34); studio.add(word);
+const word = label('AI Build Master', { size: 0.055, font: 'ui-sans-serif,-apple-system,Arial', weight: 300 }); word.position.set(0.1, 1.58, -1.34); studio.add(word);
 
 const deskTex = woodTexture({ tone: [112, 70, 40], planks: 5, repeat: [1, 1] });
 const deskMat = new THREE.MeshStandardMaterial({ map: deskTex, roughness: 0.38 });
@@ -223,7 +223,7 @@ const panel = glassPanel(app, {
   draw(ctx, w, h) {
     ctx.fillStyle = '#D6892A'; ctx.fillRect(64, 70, 60, 3);
     ctx.fillStyle = '#EBE2D2'; ctx.font = '400 24px ui-sans-serif, -apple-system, Arial'; ctx.letterSpacing = '6px';
-    ctx.fillText('CONNECT AI LAB  ·  AR DESK', 64, 122);
+    ctx.fillText('AI Build Master  ·  AR DESK', 64, 122);
     ctx.letterSpacing = '0px';
     ctx.font = '400 30px ui-sans-serif, -apple-system, Arial'; ctx.fillStyle = 'rgba(235,226,210,0.6)';
     ctx.fillText('Next', 64, 196);

@@ -1,6 +1,6 @@
 # NOTICE
 
-connect-ai-xr is made by CONNECT AI LAB. Its own code (bin/, lib/, skill/, templates/, vendor/connect-xr.js) is under the licence in LICENSE (MIT + Commons Clause).
+connect-ai-xr is made by AI Build Master. Its own code (bin/, lib/, skill/, templates/, vendor/connect-xr.js) is under the licence in LICENSE (MIT + Commons Clause).
 
 ## Included third-party code
 
